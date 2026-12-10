@@ -32,6 +32,37 @@ button { font: inherit; }
 }
 .section-kicker { color: #f6cc66; letter-spacing: .28em; }
 .section-title { color: #fff3d4; text-shadow: 0 4px 24px rgba(251, 191, 36, .14); }
+.petal-hit {
+  transform-box: view-box;
+  transform-origin: 50% 46.3%;
+  transition: transform .28s ease, filter .28s ease;
+}
+.petal-hit:hover,
+.petal-hit:focus-visible,
+.petal-hit.is-active {
+  filter: drop-shadow(0 0 9px rgba(255, 232, 163, .8));
+  transform: scale(1.08);
+}
+.petal-hit:focus-visible { outline: none; }
+.petal-sway {
+  transform-box: view-box;
+  transform-origin: 50% 46.3%;
+  animation: petal-sway 4.8s ease-in-out infinite;
+}
+@keyframes petal-sway {
+  0%, 100% { transform: rotate(-2deg) translateY(0); }
+  50% { transform: rotate(2deg) translateY(-2px); }
+}
+.letter-paper {
+  border: 1px solid rgba(112, 78, 39, .25);
+  color: #49351f;
+  background-color: #f3e8ce;
+  background-image:
+    radial-gradient(ellipse at 18% 12%, rgba(255, 255, 255, .48), transparent 42%),
+    repeating-linear-gradient(0deg, rgba(107, 76, 38, .025) 0, rgba(107, 76, 38, .025) 1px, transparent 1px, transparent 4px),
+    repeating-linear-gradient(91deg, rgba(255, 255, 255, .08) 0, rgba(255, 255, 255, .08) 1px, transparent 1px, transparent 6px);
+  box-shadow: 0 22px 55px rgba(9, 6, 3, .28), inset 0 0 35px rgba(126, 91, 48, .08);
+}
 .sunflower {
   position: absolute;
   top: -12vh;

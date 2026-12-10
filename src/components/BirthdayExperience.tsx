@@ -26,7 +26,7 @@ function SunflowerIllustration({ flowers, selected, onSelect }: {
       {flowers.slice(0, 5).map((flower, index) => (
         <g
           key={flower.name}
-          className="cursor-pointer outline-none transition-transform hover:brightness-110 focus:brightness-110"
+          className={`petal-hit cursor-pointer outline-none ${selected === index ? "is-active" : ""}`}
           role="button"
           tabIndex={0}
           aria-label={`Tampilkan pesan ${index + 1}: ${flower.message}`}
@@ -39,13 +39,16 @@ function SunflowerIllustration({ flowers, selected, onSelect }: {
             }
           }}
         >
-          <path
-            d="M140 139 C117 117 113 77 140 40 C167 77 163 117 140 139Z"
-            transform={`rotate(${index * 72} 140 139)`}
-            fill={flower.color}
-            stroke="#ffe8a3"
-            strokeWidth="2"
-          />
+          <g className="petal-sway" style={{ animationDelay: `${index * -0.65}s` }}>
+            <path
+              className="petal-shape"
+              d="M140 139 C117 117 113 77 140 40 C167 77 163 117 140 139Z"
+              transform={`rotate(${index * 72} 140 139)`}
+              fill={flower.color}
+              stroke={selected === index ? "#fff8df" : "#ffe8a3"}
+              strokeWidth={selected === index ? "4" : "2"}
+            />
+          </g>
         </g>
       ))}
       <circle cx="140" cy="139" r="31" fill="#6c3e16" stroke="#392710" strokeWidth="3" />
@@ -391,12 +394,12 @@ export default function BirthdayExperience() {
 
           <section id="letter" className="scroll-mt-12 py-16 sm:py-20">
             <SectionHeading eyebrow="A LETTER FOR YOU" title="A few words from my heart" />
-            <article className="glass-card relative mx-auto mt-10 max-w-2xl overflow-hidden rounded-[26px] p-7 sm:p-12">
-              <div className="pointer-events-none absolute inset-3 rounded-[20px] border border-amber-100/10" />
-              <span className="absolute right-8 top-6 text-3xl text-amber-200/70" aria-hidden="true">♡</span>
-              <p className="relative mb-7 text-xs tracking-[.2em] text-amber-200/60">{birthday.letterDate}</p>
+            <article className="letter-paper relative mx-auto mt-10 max-w-2xl overflow-hidden rounded-[26px] p-7 sm:p-12">
+              <div className="pointer-events-none absolute inset-3 rounded-[20px] border border-[#76562f]/15" />
+              <span className="absolute right-8 top-6 text-3xl text-[#9b7041]/70" aria-hidden="true">♡</span>
+              <p className="relative mb-7 text-xs tracking-[.2em] text-[#765b38]/75">{birthday.letterDate}</p>
               <div className="relative space-y-4">
-                {birthday.letter.map((paragraph) => <p key={paragraph} className="serif text-base leading-8 text-amber-50/85 sm:text-lg">{paragraph}</p>)}
+                {birthday.letter.map((paragraph) => <p key={paragraph} className="serif text-base leading-8 text-[#49351f] sm:text-lg">{paragraph}</p>)}
               </div>
             </article>
           </section>
