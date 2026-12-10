@@ -1,0 +1,29 @@
+{
+  "name": "Deyi",
+  "sender": "Aldho",
+  "specialDate": "11 Desember 2026",
+  "letterDate": "11 Desember 2026",
+  "greeting": "Untuk hari paling istimewa dari seseorang yang paling istimewa.",
+  "letter": [
+    "Untuk kamu yang selalu berhasil membuat hari biasa terasa lebih indah, selamat bertambah usia, ya.",
+    "Terima kasih sudah menjadi rumah untuk cerita-ceritaku, tempat pulang yang selalu menenangkan, dan alasan kecil di balik banyak senyumku. Semoga tahun ini membawa banyak hal baik yang selama ini kamu doakan.",
+    "Aku akan terus memilihmu, di hari yang penuh tawa maupun di hari yang berjalan pelan. Semoga kita punya lebih banyak waktu untuk tumbuh, bermimpi, dan menciptakan kenangan bersama.",
+    "Hari ini dan setiap hari, kamu pantas dicintai dengan lembut. Selamat ulang tahun, putri.",
+    "Sorry terlalu romantis, ini dari AI nya langsung, hehe prengg"
+  ],
+  "flowers": [
+    { "name": "Kelopak 1", "message": "Seperti bunga matahari ini yang selalu menyinari hatiku, atsekk.", "color": "#fbbf24" },
+    { "name": "Kelopak 2", "message": "Semoga deyi tidak menjadi cewe bingung lagi.", "color": "#f59e0b" },
+    { "name": "Kelopak 3", "message": "tetaplah menjadi Hopeless Romantic dey, karena aku juga sama.", "color": "#fcd34d" },
+    { "name": "Kelopak 4", "message": "gimana suka ga dengan ucapan ku ini?.", "color": "#fbbf24" },
+    { "name": "Kelopak 5", "message": "itu aja sih, makasih \"babe\"", "color": "#f59e0b" }
+  ],
+  "photos": [
+    { "image": "/assets/foto/aldhodeyi1.jpg", "caption": "btw, bagus banget outfit kamu disini" },
+    { "image": "/assets/foto/aldhodeyi2.jpg", "caption": "pas di tm, makasih udah ngajakin" }
+  ],
+  "songs": [
+    { "title": "Jatuh Suka", "artist": "Tulus", "src": "/audio/jatuh-suka-tulus.mp3" }
+  ],
+  "closing": "Semoga semua hal baik menemukan jalan pulang kepadamu. Aku akan selalu ada di sini, merayakan kamu—hari ini, besok, dan seterusnya."
+}

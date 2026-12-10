@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750">
+  <defs><linearGradient id="room" x2="0" y2="1"><stop stop-color="#e9cc94"/><stop offset=".58" stop-color="#9d7642"/><stop offset="1" stop-color="#49351e"/></linearGradient></defs>
+  <rect width="600" height="750" fill="url(#room)"/><rect x="64" y="86" width="472" height="346" rx="12" fill="#f3d8c0" opacity=".83"/>
+  <rect x="88" y="110" width="205" height="290" fill="#dfb96d"/><rect x="308" y="110" width="204" height="290" fill="#c69d59"/>
+  <path d="M90 321 Q145 240 210 290 T292 250 V400 H90Z" fill="#665238"/><circle cx="423" cy="194" r="47" fill="#ffe2b7"/>
+  <rect x="0" y="452" width="600" height="298" fill="#493923"/><path d="M64 491 H530 L505 668 H85Z" fill="#a88348"/>
+  <path d="M174 472 Q187 414 258 424 Q312 431 314 492Z" fill="#392e20"/><path d="M336 477 Q349 423 408 433 Q463 441 466 490Z" fill="#392e20"/>
+  <ellipse cx="301" cy="504" rx="37" ry="10" fill="#e8c8a9"/><path d="M284 502 Q288 470 301 469 Q314 472 318 502Z" fill="#f7e6d1"/><path d="M300 468 Q312 451 324 465" fill="none" stroke="#f8e4c9" stroke-width="5"/>
+  <g fill="#fff1d2" opacity=".65"><circle cx="127" cy="554" r="4"/><circle cx="485" cy="584" r="3"/><circle cx="100" cy="147" r="5"/></g>
+</svg>
